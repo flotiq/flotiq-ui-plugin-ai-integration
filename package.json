@@ -21,7 +21,7 @@
     "globals": "^17.13.0",
     "postcss": "^8.5.31",
     "postcss-url": "^10.1.4",
-    "prettier": "^3.9.10"
+    "prettier": "^3.10.1"
   },
   "dependencies": {
     "i18next": "^26.5.2"
