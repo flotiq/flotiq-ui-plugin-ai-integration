@@ -24,6 +24,6 @@
     "prettier": "^3.10.1"
   },
   "dependencies": {
-    "i18next": "^27.2.10"
+    "i18next": "^27.2.17"
   }
 }
